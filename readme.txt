@@ -4,7 +4,7 @@ Tags: chatbot, ai chatbot, ai assistant, lead generation, live chat
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -13,6 +13,8 @@ Starts like a chatbot. Works like your best employee. An AI chatbot that knows y
 == Description ==
 
 **Never miss a customer again.** Neuro starts like a chatbot and works like your best employee. It reads your site, answers your visitors' questions day and night, and when someone is ready to buy or book, it takes their details and emails them to you.
+
+**Questions before you start, or need help?** Chat with Neuro at https://siteneuro.com/neuro or email hello@siteneuro.com. A person replies, usually within a few hours.
 
 **Start on the Free plan:** 20 AI conversations a month, no card needed. Connecting takes a minute: press **Connect Neuro**, sign in, approve. No code, no keys to copy.
 
@@ -44,6 +46,10 @@ Prices and what each plan includes: https://siteneuro.com/neuro#pricing
 3. Sign in (with Google or an email link) and approve. You come straight back to WordPress, connected. The chat appears on your site within a minute.
 
 == Frequently Asked Questions ==
+
+= How do I get help? =
+
+Chat with Neuro at https://siteneuro.com/neuro (it can pass you to the team), or email hello@siteneuro.com. A person replies, usually within a few hours. You can also ask in this plugin's support forum on WordPress.org; it is answered too.
 
 = How much does it cost? =
 
@@ -101,6 +107,9 @@ Privacy policy: https://siteneuro.com/legal/privacy
 
 == Changelog ==
 
+= 1.0.4 =
+* Settings → Neuro shows how to reach the team: chat at siteneuro.com/neuro or email hello@siteneuro.com.
+
 = 1.0.3 =
 * Renamed to Neuro AI Chatbot for the WordPress.org directory.
 
@@ -108,6 +117,9 @@ Privacy policy: https://siteneuro.com/legal/privacy
 * The chat no longer appears inside page builders (Elementor, Divi, Beaver Builder, Bricks, Oxygen and others) or the Customizer while you edit.
 
 == Upgrade Notice ==
+
+= 1.0.4 =
+Shows how to get help from the Neuro team on the settings page.
 
 = 1.0.3 =
 New name, same plugin.

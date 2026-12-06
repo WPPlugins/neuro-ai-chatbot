@@ -3,7 +3,7 @@
  * Plugin Name:       Neuro AI Chatbot
  * Plugin URI:        https://siteneuro.com/neuro
  * Description:       Neuro, the AI chatbot for small business: answers your visitors from your own website, day and night, and sends you the leads. Connect in one click.
- * Version:           1.0.3
+ * Version:           1.0.4
  * Requires at least: 6.3
  * Requires PHP:      7.4
  * Author:            SiteNeuro
@@ -28,7 +28,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 if ( ! defined( 'NEURO_AI_BASE' ) ) {
 	define( 'NEURO_AI_BASE', 'https://siteneuro.com' );
 }
-define( 'NEURO_AI_VERSION', '1.0.3' );
+define( 'NEURO_AI_VERSION', '1.0.4' );
 define( 'NEURO_AI_SLUG', 'neuro-ai-chatbot' );
 
 /** The site's public key, or '' when not connected. */
@@ -290,5 +290,14 @@ function neuro_ai_render_settings() {
 		wp_nonce_field( 'neuro_ai_disconnect' );
 		echo '<p><button type="submit" class="button" name="neuro_ai_disconnect" value="1">' . esc_html__( 'Disconnect', 'neuro-ai-chatbot' ) . '</button></p></form>';
 	}
+	// Support line (founder, 2026-12-06): help where a stuck owner is, before a review.
+	printf(
+		'<p class="description">%1$s <a href="%2$s" target="_blank" rel="noopener">%3$s</a> %4$s <a href="mailto:hello@siteneuro.com">hello@siteneuro.com</a>. %5$s</p>',
+		esc_html__( 'Questions or a problem? Chat with us at', 'neuro-ai-chatbot' ),
+		esc_url( NEURO_AI_BASE . '/neuro' ),
+		esc_html__( 'siteneuro.com/neuro', 'neuro-ai-chatbot' ),
+		esc_html__( 'or email', 'neuro-ai-chatbot' ),
+		esc_html__( 'A person replies, usually within a few hours.', 'neuro-ai-chatbot' )
+	);
 	echo '</div>';
 }
